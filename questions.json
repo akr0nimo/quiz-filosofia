@@ -1,0 +1,332 @@
+[
+  {
+    "q": "¿Qué corriente sostiene que la razón es la principal fuente del conocimiento?",
+    "options": [
+      "Positivismo",
+      "Conductismo",
+      "Racionalismo",
+      "Escepticismo"
+    ],
+    "answer": 2,
+    "explanation": "El racionalismo considera la razón como la fuente principal del conocimiento."
+  },
+  {
+    "q": "¿Qué corriente afirma que el conocimiento debe basarse en hechos observables y medibles?",
+    "options": [
+      "Racionalismo",
+      "Positivismo",
+      "Idealismo",
+      "Metafísica"
+    ],
+    "answer": 1,
+    "explanation": "El positivismo privilegia la observación y la medición."
+  },
+  {
+    "q": "¿Cuál de las siguientes corrientes duda de la posibilidad de alcanzar una certeza absoluta?",
+    "options": [
+      "Dogmatismo",
+      "Escolasticismo",
+      "Escepticismo",
+      "Positivismo"
+    ],
+    "answer": 2,
+    "explanation": "El escepticismo cuestiona la posibilidad de una certeza absoluta."
+  },
+  {
+    "q": "¿Qué postura sostiene que la realidad puede conocerse tal como es?",
+    "options": [
+      "Escepticismo",
+      "Existencialismo",
+      "Dogmatismo",
+      "Idealismo"
+    ],
+    "answer": 2,
+    "explanation": "El dogmatismo sostiene que existen verdades aceptables como ciertas."
+  },
+  {
+    "q": "¿Qué disciplina analiza cómo la ciencia produce y justifica sus conocimientos?",
+    "options": [
+      "Metafísica",
+      "Epistemología",
+      "Sociología",
+      "Psique"
+    ],
+    "answer": 1,
+    "explanation": "La epistemología estudia el conocimiento científico."
+  },
+  {
+    "q": "¿Cuál de las siguientes preguntas pertenece principalmente a la metafísica?",
+    "options": [
+      "¿Cómo valida la ciencia una teoría?",
+      "¿Cómo se comportan los grupos humanos?",
+      "¿Qué es el ser?",
+      "¿Cómo aprendemos mediante la experiencia?"
+    ],
+    "answer": 2,
+    "explanation": "La metafísica estudia el ser y la realidad."
+  },
+  {
+    "q": "¿Qué corriente sostiene que la realidad puede estar influida por la conciencia?",
+    "options": [
+      "Conductismo",
+      "Positivismo",
+      "Idealismo",
+      "Estructuralismo"
+    ],
+    "answer": 2,
+    "explanation": "El idealismo atribuye un papel central a la conciencia."
+  },
+  {
+    "q": "¿Qué corriente estudia principalmente las conductas observables?",
+    "options": [
+      "Conductismo",
+      "Idealismo",
+      "Existencialismo",
+      "Metafísica"
+    ],
+    "answer": 0,
+    "explanation": "El conductismo se centra en la conducta observable."
+  },
+  {
+    "q": "Observar muchos casos y concluir una regla general corresponde a:",
+    "options": [
+      "Duda metódica",
+      "Método inductivo",
+      "Juicio analítico",
+      "Dogmatismo"
+    ],
+    "answer": 1,
+    "explanation": "El método inductivo generaliza a partir de casos particulares."
+  },
+  {
+    "q": "¿Cuál es un juicio analítico?",
+    "options": [
+      "Todos los cisnes son blancos",
+      "El hierro se expande al calentarse",
+      "Un cuadrado tiene cuatro lados",
+      "La Tierra gira alrededor del Sol"
+    ],
+    "answer": 2,
+    "explanation": "La definición del concepto contiene la verdad."
+  },
+  {
+    "q": "¿Qué concepto se relaciona con 'Pienso, luego existo'?",
+    "options": [
+      "Escepticismo",
+      "Duda metódica",
+      "Arché",
+      "Positivismo"
+    ],
+    "answer": 1,
+    "explanation": "Es la conclusión de la duda metódica de Descartes."
+  },
+  {
+    "q": "¿Qué diferencia existe entre epistemología y metafísica?",
+    "options": [
+      "Mente y sociedad",
+      "Conocimiento científico y realidad",
+      "Ninguna",
+      "Experimentos"
+    ],
+    "answer": 1,
+    "explanation": "Estudian objetos distintos."
+  },
+  {
+    "q": "¿Qué tienen en común racionalismo y cartesianismo?",
+    "options": [
+      "Observación",
+      "Razón",
+      "Rechazo de lógica",
+      "Sociología"
+    ],
+    "answer": 1,
+    "explanation": "Ambos consideran la razón fundamental."
+  },
+  {
+    "q": "¿Qué pareja representa posiciones opuestas?",
+    "options": [
+      "Metafísica y Sociología",
+      "Existencialismo y Conductismo",
+      "Dogmatismo y Escepticismo",
+      "Psique y Conciencia"
+    ],
+    "answer": 2,
+    "explanation": "Uno afirma certezas y el otro las cuestiona."
+  },
+  {
+    "q": "¿Qué concepto busca explicar el origen de la realidad?",
+    "options": [
+      "Arché",
+      "Psique",
+      "Conductismo",
+      "Sociología"
+    ],
+    "answer": 0,
+    "explanation": "Arché es el principio u origen fundamental."
+  },
+  {
+    "q": "¿Qué concepto se relaciona más con el mundo interior humano?",
+    "options": [
+      "Physis",
+      "Arché",
+      "Psique",
+      "Positivismo"
+    ],
+    "answer": 2,
+    "explanation": "La psique es el mundo interno o alma."
+  },
+  {
+    "q": "¿Qué estudia el estructuralismo?",
+    "options": [
+      "Sociedad",
+      "Componentes de la mente",
+      "Fe y razón",
+      "Universo"
+    ],
+    "answer": 1,
+    "explanation": "Analiza los elementos básicos de la mente consciente."
+  },
+  {
+    "q": "¿Qué tienen en común conciencia y psique?",
+    "options": [
+      "Aspectos internos",
+      "Corrientes",
+      "Sociedad",
+      "Método científico"
+    ],
+    "answer": 0,
+    "explanation": "Ambas se refieren a procesos internos."
+  },
+  {
+    "q": "Explicar la fe mediante argumentos racionales corresponde a:",
+    "options": [
+      "Escolasticismo",
+      "Positivismo",
+      "Conductismo",
+      "Existencialismo"
+    ],
+    "answer": 0,
+    "explanation": "La escolástica busca armonizar fe y razón."
+  },
+  {
+    "q": "¿Qué afirmación sería existencialista?",
+    "options": [
+      "Solo experimentos",
+      "Solo razón",
+      "Construyo el sentido de mi vida",
+      "Verdades absolutas"
+    ],
+    "answer": 2,
+    "explanation": "El existencialismo destaca las decisiones personales."
+  },
+  {
+    "q": "Solo aceptar como válido lo observable y medible corresponde a:",
+    "options": [
+      "Racionalismo",
+      "Positivismo",
+      "Idealismo",
+      "Existencialismo"
+    ],
+    "answer": 1,
+    "explanation": "Es la postura positivista."
+  },
+  {
+    "q": "¿Qué pareja está correctamente relacionada?",
+    "options": [
+      "Positivismo→Razón",
+      "Dogmatismo→Duda",
+      "Existencialismo→Construye su esencia",
+      "Epistemología→Universo"
+    ],
+    "answer": 2,
+    "explanation": "El existencialismo sostiene que la esencia se construye."
+  },
+  {
+    "q": "¿Qué corriente propone cuestionar todo lo que no sea seguro?",
+    "options": [
+      "Dogmatismo",
+      "Positivismo",
+      "Cartesianismo",
+      "Escolasticismo"
+    ],
+    "answer": 2,
+    "explanation": "El cartesianismo utiliza la duda metódica."
+  },
+  {
+    "q": "¿Qué concepto representa la fuerza de transformación de la naturaleza?",
+    "options": [
+      "Psique",
+      "Physis",
+      "Arché",
+      "Conciencia"
+    ],
+    "answer": 1,
+    "explanation": "Physis es la naturaleza en constante cambio."
+  },
+  {
+    "q": "¿Qué estructura produce melatonina?",
+    "options": [
+      "Hipotálamo",
+      "Corteza",
+      "Glándula pineal",
+      "Cerebelo"
+    ],
+    "answer": 2,
+    "explanation": "La glándula pineal participa en la regulación del sueño."
+  },
+  {
+    "q": "¿Qué ciencia estudia la sociedad?",
+    "options": [
+      "Metafísica",
+      "Epistemología",
+      "Sociología",
+      "Conductismo"
+    ],
+    "answer": 2,
+    "explanation": "La sociología estudia las relaciones humanas."
+  },
+  {
+    "q": "¿Qué define mejor la conciencia?",
+    "options": [
+      "Origen del universo",
+      "Percibir pensamientos y acciones",
+      "Corriente medieval",
+      "Conducta"
+    ],
+    "answer": 1,
+    "explanation": "La conciencia permite reconocer el mundo interno y externo."
+  },
+  {
+    "q": "Generalizar que la luz favorece el crecimiento vegetal tras observar casos corresponde a:",
+    "options": [
+      "Deductivo",
+      "Analítico",
+      "Inductivo",
+      "Dogmatismo"
+    ],
+    "answer": 2,
+    "explanation": "Es una inferencia inductiva."
+  },
+  {
+    "q": "¿Diferencia entre Arché y Physis?",
+    "options": [
+      "Sociedad/Mente",
+      "Origen/Transformación",
+      "Ninguna",
+      "Corrientes"
+    ],
+    "answer": 1,
+    "explanation": "Arché es origen; Physis es desarrollo y cambio."
+  },
+  {
+    "q": "¿Relación entre racionalismo y cartesianismo?",
+    "options": [
+      "Observación",
+      "Razón fundamental",
+      "Niegan verdad",
+      "Conducta"
+    ],
+    "answer": 1,
+    "explanation": "El cartesianismo es una forma de racionalismo."
+  }
+]

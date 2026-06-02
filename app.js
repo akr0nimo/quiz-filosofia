@@ -1,0 +1,7 @@
+let qs=[],i=0,score=0,correct=0;fetch('questions.json').then(r=>r.json()).then(d=>qs=d);
+function shuffle(a){return [...a].sort(()=>Math.random()-0.5)}
+function startQuiz(){qs=shuffle(qs);start.classList.add('hidden');quiz.classList.remove('hidden');showQ()}
+function showQ(){if(i>=qs.length)return finish();let q=qs[i];progress.textContent=`${i+1}/${qs.length}`;score.textContent=score+' pts';question.textContent=q.q;answers.innerHTML='';feedback.textContent='';exp.textContent='';let ops=q.options.map((t,n)=>({t,n}));shuffle(ops).forEach(o=>{let b=document.createElement('button');b.className='ans';b.textContent=o.t;b.onclick=()=>pick(o.n,b);answers.appendChild(b)});let t=20;bar.style.width='100%';window.tm=setInterval(()=>{t--;bar.style.width=(t/20*100)+'%';if(t<=0){clearInterval(tm);next()}},1000)}
+function pick(n,b){clearInterval(tm);let q=qs[i];if(n===q.answer){b.classList.add('ok');feedback.textContent='✅ Correcto';score+=1000;correct++;}else{b.classList.add('bad');feedback.textContent='❌ Incorrecto';}exp.textContent=q.explanation;setTimeout(next,1800)}
+function next(){i++;showQ()}
+function finish(){quiz.classList.add('hidden');end.classList.remove('hidden');let p=Math.round(correct/qs.length*100);result.textContent=`${name.value||'Jugador'}: ${correct}/${qs.length} (${p}%)`;rank.textContent=p>=90?'🏆 Maestro Filosófico':p>=70?'🎓 Pensador Avanzado':p>=50?'📚 Aprendiz':'🔍 Sigue Explorando';}
